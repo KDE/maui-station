@@ -8,6 +8,7 @@
   <name xml:lang="ca">Station</name>
   <name xml:lang="ca-valencia">Station</name>
   <name xml:lang="cs">Station</name>
+  <name xml:lang="de">Station</name>
   <name xml:lang="en-GB">Station</name>
   <name xml:lang="eo">Station</name>
   <name xml:lang="es">Station</name>
@@ -39,6 +40,7 @@
   <summary xml:lang="ca">Emulador de terminal</summary>
   <summary xml:lang="ca-valencia">Emulador de terminal</summary>
   <summary xml:lang="cs">Emulátor terminálu</summary>
+  <summary xml:lang="de">Terminal-Emulator</summary>
   <summary xml:lang="en-GB">Terminal Emulator</summary>
   <summary xml:lang="eo">Terminalimitilo</summary>
   <summary xml:lang="es">Emulador de terminal</summary>
@@ -76,6 +78,7 @@
     <p xml:lang="ca">L'Station és un emulador de terminal convergent, apte per a l'escriptori i els dispositius mòbils que usen el GNU/Linux.</p>
     <p xml:lang="ca-valencia">Station és un emulador de terminal convergent, apte per a l'escriptori i els dispositius mòbils que utilitzen GNU/Linux.</p>
     <p xml:lang="cs">Station je konvergentní emulátor terminálu určený pro stolní počítače a mobilní zařízení s operačním systémem GNU/Linux.</p>
+    <p xml:lang="de">Station ist ein konvergenter Terminal-Emulator, bereit für den Einsatz auf Desktop-Computern und Mobilgeräten, auf denen GNU/Linux installiert ist.</p>
     <p xml:lang="en-GB">Station is a convergent terminal emulator, ready for desktop and mobile devices using GNU/Linux.</p>
     <p xml:lang="eo">Station estas konverĝa terminalemulilo, preta por labortablaj kaj porteblaj aparatoj uzante GNU/Linukso.</p>
     <p xml:lang="es">Station es un emulador de terminal convergente, preparado para escritorios y dispositivos móviles que usen GNU/Linux.</p>
@@ -120,6 +123,7 @@
       <caption xml:lang="ca">L'Station a l'escriptori i al telèfon.</caption>
       <caption xml:lang="ca-valencia">Station en l'escriptori i al telèfon.</caption>
       <caption xml:lang="cs">Station v počítači a na telefonu.</caption>
+      <caption xml:lang="de">Station auf dem Desktop-Computer und Smartphone.</caption>
       <caption xml:lang="en-GB">Station in desktop and phone.</caption>
       <caption xml:lang="eo">Station en labortablo kaj poŝtelefono.</caption>
       <caption xml:lang="es">Station en el escritorio y el en teléfono.</caption>
