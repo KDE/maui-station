@@ -2,20 +2,21 @@
 # Copyright (C) 2022 This file is copyright:
 # This file is distributed under the same license as the maui-station package.
 # SPDX-FileCopyrightText: 2023 Frederik Schwarzer <schwarzer@kde.org>
+# SPDX-FileCopyrightText: 2026 Philipp Kiemle <l10n.daphipz@fastmail.de>
 msgid ""
 msgstr ""
 "Project-Id-Version: station\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2023-05-05 19:33+0200\n"
-"Last-Translator: Frederik Schwarzer <schwarzer@kde.org>\n"
+"PO-Revision-Date: 2026-12-14 19:51+0100\n"
+"Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 22.07.70\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: src/helpers/keyshelper.cpp:214
 #, kde-format
@@ -40,7 +41,7 @@ msgstr "Station"
 #: src/main.cpp:34
 #, kde-format
 msgid "Convergent terminal emulator."
-msgstr ""
+msgstr "Konvergenter Terminal-Emulator."
 
 #: src/main.cpp:38
 #, kde-format
@@ -60,7 +61,7 @@ msgstr "Befehle"
 #: src/main.qml:159
 #, kde-format
 msgid "Bookmarks"
-msgstr ""
+msgstr "Lesezeichen"
 
 #: src/main.qml:283 src/main.qml:345 src/widgets/TutorialDialog.qml:47
 #, kde-format
@@ -90,12 +91,14 @@ msgstr "Über"
 #: src/main.qml:341
 #, kde-format
 msgid "Nothing here"
-msgstr ""
+msgstr "Hier ist nichts"
 
 #: src/main.qml:342
 #, kde-format
 msgid "To start hacking open a new tab or a split screen."
 msgstr ""
+"Öffnen Sie ein neues Unterfenster oder eine neue geteilte Ansicht, um mit "
+"dem Hacken zu beginnen."
 
 #: src/main.qml:362
 #, kde-format
@@ -125,12 +128,12 @@ msgstr "Favoriten"
 #: src/main.qml:407
 #, kde-format
 msgid "Signals"
-msgstr ""
+msgstr "Signale"
 
 #: src/main.qml:418
 #, kde-format
 msgid "More Signals"
-msgstr ""
+msgstr "Mehr Signale"
 
 #. i18n("Close")
 #: src/main.qml:493
@@ -139,16 +142,18 @@ msgid ""
 "A process is still running. Are you sure you want to interrupt it and close "
 "it?"
 msgstr ""
+"Es wird immer noch ein Prozess ausgeführt. Möchten Sie ihn wirklich beenden "
+"und es schließen?"
 
 #: src/main.qml:524
 #, kde-format
 msgid "Do you want to restore the previous session?"
-msgstr ""
+msgstr "Möchten Sie die vorherige Sitzung wiederherstellen?"
 
 #: src/widgets/CommandShortcuts.qml:19
 #, kde-format
 msgid "Filter/Add"
-msgstr ""
+msgstr "Filter/Hinzufügen"
 
 #: src/widgets/CommandShortcuts.qml:36
 #, kde-format
@@ -158,7 +163,7 @@ msgstr "Befehl bearbeiten"
 #: src/widgets/CommandShortcuts.qml:37
 #, kde-format
 msgid "Edit a command shortcut"
-msgstr ""
+msgstr "Einen Kurzbefehl bearbeiten"
 
 #: src/widgets/CommandShortcuts.qml:48
 #, kde-format
@@ -268,30 +273,29 @@ msgid "Translucency"
 msgstr "Transparenz"
 
 #: src/widgets/SettingsDialog.qml:164
-#, fuzzy, kde-format
-#| msgid "Translucency"
+#, kde-format
 msgid "Translucent background."
-msgstr "Transparenz"
+msgstr "Durchscheinender Hintergrund"
 
 #: src/widgets/SettingsDialog.qml:175
 #, kde-format
 msgid "Tab Title"
-msgstr ""
+msgstr "Name des Unterfensters"
 
 #: src/widgets/SettingsDialog.qml:183
 #, kde-format
 msgid "Auto"
-msgstr ""
+msgstr "Auto"
 
 #: src/widgets/SettingsDialog.qml:190
 #, kde-format
 msgid "Process"
-msgstr ""
+msgstr "Prozess"
 
 #: src/widgets/SettingsDialog.qml:197
 #, kde-format
 msgid "Directory"
-msgstr ""
+msgstr "Ordner"
 
 #: src/widgets/SettingsDialog.qml:207
 #, kde-format
@@ -301,12 +305,12 @@ msgstr "Terminal"
 #: src/widgets/SettingsDialog.qml:212
 #, kde-format
 msgid "Save Session"
-msgstr ""
+msgstr "Sitzung speichern"
 
 #: src/widgets/SettingsDialog.qml:213
 #, kde-format
 msgid "Restore previous session on startup."
-msgstr ""
+msgstr "Vorherige Sitzung beim Start wiederherstellen."
 
 #: src/widgets/SettingsDialog.qml:226
 #, kde-format
@@ -326,7 +330,7 @@ msgstr "Farbschema"
 #: src/widgets/SettingsDialog.qml:241
 #, kde-format
 msgid "Change the color scheme of the terminal."
-msgstr ""
+msgstr "Das Farbschema des Terminals ändern."
 
 #: src/widgets/SettingsDialog.qml:255
 #, kde-format
@@ -336,12 +340,12 @@ msgstr ""
 #: src/widgets/SettingsDialog.qml:268
 #, kde-format
 msgid "Display"
-msgstr ""
+msgstr "Anzeige"
 
 #: src/widgets/SettingsDialog.qml:274
 #, kde-format
 msgid "Font family and size."
-msgstr ""
+msgstr "Schriftfamilie und -größe."
 
 #: src/widgets/SettingsDialog.qml:286
 #, kde-format
@@ -351,7 +355,7 @@ msgstr "Zeilenabstand"
 #: src/widgets/SettingsDialog.qml:298
 #, kde-format
 msgid "History Size"
-msgstr ""
+msgstr "Größe des Verlaufs"
 
 #: src/widgets/SettingsDialog.qml:299
 #, kde-format
@@ -361,12 +365,12 @@ msgstr ""
 #: src/widgets/SettingsDialog.qml:311
 #, kde-format
 msgid "Enable Bold"
-msgstr ""
+msgstr "Fettschrift aktivieren"
 
 #: src/widgets/SettingsDialog.qml:322
 #, kde-format
 msgid "Blinking Cursor"
-msgstr ""
+msgstr "Blinkender Cursor"
 
 #: src/widgets/SettingsDialog.qml:333
 #, kde-format
@@ -379,40 +383,39 @@ msgid "Antialias text"
 msgstr ""
 
 #: src/widgets/Terminal.qml:80
-#, fuzzy, kde-format
-#| msgid "New Command"
+#, kde-format
 msgid "Save as Command"
-msgstr "Neuer Befehl"
+msgstr "Als Befehl speichern"
 
 #: src/widgets/Terminal.qml:89
 #, kde-format
 msgid "Open Current Location"
-msgstr ""
+msgstr "Aktuellen Ort öffnen"
 
 #: src/widgets/Terminal.qml:122
 #, kde-format
 msgid "Email"
-msgstr ""
+msgstr "E-Mail"
 
 #: src/widgets/Terminal.qml:132
 #, kde-format
 msgid "Search Web"
-msgstr ""
+msgstr "Websuche"
 
 #: src/widgets/Terminal.qml:142
 #, kde-format
 msgid "Watch for Silence"
-msgstr ""
+msgstr "Auf Inaktivität überwachen"
 
 #: src/widgets/TerminalLayout.qml:29
 #, kde-format
 msgid "View"
-msgstr ""
+msgstr "Ansicht"
 
 #: src/widgets/TerminalLayout.qml:40
 #, kde-format
 msgid "Process Finished"
-msgstr ""
+msgstr "Prozess beendet"
 
 #: src/widgets/TerminalLayout.qml:40
 #, kde-format
@@ -422,22 +425,24 @@ msgstr ""
 #: src/widgets/TerminalLayout.qml:60
 #, kde-format
 msgid "Pending Process"
-msgstr ""
+msgstr "Ausstehender Prozess"
 
 #: src/widgets/TerminalLayout.qml:60
 #, kde-format
 msgid "Running process '%1' has been inactive for more than 30 seconds."
-msgstr ""
+msgstr "Der laufende Prozess „%1“ ist seit über 30 Sekunden inaktiv."
 
 #: src/widgets/TutorialDialog.qml:16
 #, kde-format
 msgid "When using a keyboard you can use the following shortcuts to navigate."
 msgstr ""
+"Wenn Sie eine Tastatur verwenden, können Sie die folgenden Kurzbefehle "
+"nutzen."
 
 #: src/widgets/TutorialDialog.qml:21
 #, kde-format
 msgid "Open a new split view, vertically or horizontally."
-msgstr ""
+msgstr "Eine neue geteilte Ansicht öffnen, waagerecht oder senkrecht."
 
 #: src/widgets/TutorialDialog.qml:67
 #, kde-format
@@ -457,42 +462,46 @@ msgstr "Wechseln"
 #: src/widgets/TutorialDialog.qml:89
 #, kde-format
 msgid "Switch between split views."
-msgstr ""
+msgstr "Zwischen geteilten Ansichten wechseln."
 
 #: src/widgets/TutorialDialog.qml:112
 #, kde-format
 msgid "On touch devices you can use the following gestures to navigate."
 msgstr ""
+"Auf Touch-Geräten können Sie die folgenden Gesten zur Navigation verwenden."
 
 #: src/widgets/TutorialDialog.qml:116
 #, kde-format
 msgid "Up & Down"
-msgstr ""
+msgstr "Hoch & Runter"
 
 #: src/widgets/TutorialDialog.qml:117
 #, kde-format
 msgid "Swipe up or down to navigate the commands history."
 msgstr ""
+"Wischen Sie nach oben oder unten, um den Befehlsverlauf durchzublättern."
 
 #: src/widgets/TutorialDialog.qml:122
 #, kde-format
 msgid "Left & Right"
-msgstr ""
+msgstr "Links & Rechts"
 
 #: src/widgets/TutorialDialog.qml:123
 #, kde-format
 msgid "Swipe left or right to move through the command line to edit."
 msgstr ""
+"Wischen Sie nach links oder rechts, um den Cursor in der Befehlszeile zu "
+"verschieben."
 
 #: src/widgets/TutorialDialog.qml:128
 #, kde-format
 msgid "Two Fingers Left & Right"
-msgstr ""
+msgstr "Zwei Finger Links & Rechts"
 
 #: src/widgets/TutorialDialog.qml:129
 #, kde-format
 msgid "Swipe up or down with two fingers to scroll."
-msgstr ""
+msgstr "Wischen Sie mit zwei Fingern nach oben oder unten, um zu scrollen."
 
 #: src/widgets/TutorialDialog.qml:140
 #, kde-format
@@ -502,7 +511,7 @@ msgstr "Erstellen"
 #: src/widgets/TutorialDialog.qml:141
 #, kde-format
 msgid "Create a new command shortcut to quickly trigger actions."
-msgstr ""
+msgstr "Erstellen Sie einen neuen Kurzbefehl, um schnell Aktionen auszuführen."
 
 #: src/widgets/TutorialDialog.qml:145
 #, kde-format
