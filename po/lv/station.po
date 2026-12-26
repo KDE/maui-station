@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the maui-station package.
 #
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: maui-station\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2025-06-30 16:50+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -21,7 +22,7 @@ msgstr ""
 #: src/helpers/keyshelper.cpp:214
 #, kde-format
 msgid "Pause"
-msgstr "Pauze"
+msgstr "Pauzēt"
 
 #: src/helpers/keyshelper.cpp:215
 #, kde-format
@@ -111,7 +112,7 @@ msgstr "Nano"
 #: src/main.qml:380
 #, kde-format
 msgid "Ctrl Modifiers"
-msgstr "„Ctrl“ modifikatori"
+msgstr "„Ctrl“ modificētājtaustiņi"
 
 #: src/main.qml:389 src/widgets/TutorialDialog.qml:111
 #, kde-format
@@ -144,7 +145,7 @@ msgstr "Joprojām darbojas process. Vai tiešām vēlaties to apturēt un aizvē
 #: src/main.qml:524
 #, kde-format
 msgid "Do you want to restore the previous session?"
-msgstr "Vai vēlaties atjaunot uz iepriekšējo sesiju?"
+msgstr "Vai vēlaties atjaunot iepriekšējo sesiju?"
 
 #: src/widgets/CommandShortcuts.qml:19
 #, kde-format
@@ -194,17 +195,17 @@ msgstr "Brīdinājumi"
 #: src/widgets/SettingsDialog.qml:60
 #, kde-format
 msgid "Running Task"
-msgstr "Palaistie darbi"
+msgstr "Palaists uzdevums"
 
 #: src/widgets/SettingsDialog.qml:61
 #, kde-format
 msgid "Prevent from closing a running task."
-msgstr "Novērst palaista darba aizvēršanu."
+msgstr "Novērst palaista uzdevuma aizvēršanu."
 
 #: src/widgets/SettingsDialog.qml:72
 #, kde-format
 msgid "Finished Task"
-msgstr "Pabeigts darbs"
+msgstr "Pabeigts uzdevums"
 
 #: src/widgets/SettingsDialog.qml:73
 #, kde-format
@@ -237,7 +238,7 @@ msgstr "Krāsa"
 #: src/widgets/SettingsDialog.qml:104
 #, kde-format
 msgid "Switch between light and dark colorscheme."
-msgstr "Pārslēgties starp gaišo un tumšo motīvu."
+msgstr "Pārslēgties starp gaišo un tumšo krāsu shēmu."
 
 #: src/widgets/SettingsDialog.qml:112
 #, kde-format
@@ -273,7 +274,7 @@ msgstr "Caurspīdīgums"
 #: src/widgets/SettingsDialog.qml:164
 #, kde-format
 msgid "Translucent background."
-msgstr "Caurspīdīgs fons"
+msgstr "Caurspīdīgs fons."
 
 #: src/widgets/SettingsDialog.qml:175
 #, kde-format
@@ -308,7 +309,7 @@ msgstr "Saglabāt sesiju"
 #: src/widgets/SettingsDialog.qml:213
 #, kde-format
 msgid "Restore previous session on startup."
-msgstr "Palaižot programmu, atjaunot iepriekšējo sesiju"
+msgstr "Palaižot programmu, atjaunot iepriekšējo sesiju."
 
 #: src/widgets/SettingsDialog.qml:226
 #, kde-format
@@ -385,7 +386,7 @@ msgstr "Nogludināts teksts"
 #: src/widgets/Terminal.qml:80
 #, kde-format
 msgid "Save as Command"
-msgstr "Saglabāts kā komanda"
+msgstr "Saglabāt kā komandu"
 
 #: src/widgets/Terminal.qml:89
 #, kde-format
@@ -420,7 +421,7 @@ msgstr "Process ir pabeigts"
 #: src/widgets/TerminalLayout.qml:40
 #, kde-format
 msgid "Running task has finished for tab: %1"
-msgstr "Cilnē process ir beidzis darbu: %1"
+msgstr "Palaistais uzdevums cilnē ir pabeigts: %1"
 
 #: src/widgets/TerminalLayout.qml:60
 #, kde-format
